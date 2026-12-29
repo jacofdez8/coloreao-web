@@ -762,13 +762,15 @@ a {
   pointer-events: none;
 }
 
-/* Quién soy section */
+/* Quién soy section (tightly paired with the final desk photo below) */
 .about-band {
   position: relative;
   z-index: 1;
   width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   background: var(--bg);
-  padding: clamp(64px, 9vw, 112px) 32px;
+  padding: clamp(56px, 7.5vw, 92px) 32px 24px;
 }
 
 .about-inner {
@@ -778,7 +780,7 @@ a {
 }
 
 .about-inner .section-title {
-  margin-bottom: 24px;
+  margin-bottom: 14px;
 }
 
 .about-copy {
@@ -1111,7 +1113,7 @@ a {
   }
 
   .about-band {
-    padding: 56px 22px;
+    padding: 46px 22px 18px;
   }
 
   .site-footer {
