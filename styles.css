@@ -181,12 +181,11 @@ a {
   z-index: 1;
   width: 100%;
   max-width: 1240px;
-  min-height: 86svh;
+  min-height: 88svh;
   margin: 0 auto;
-  padding: 16px 32px 24px;
+  padding: 20px 32px 44px;
   display: flex;
   flex-direction: column;
-  overflow-x: clip;
 }
 
 /* Top bar: hamburger left, coloreao logo right */
@@ -196,8 +195,8 @@ a {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  padding-top: 4px;
-  padding-bottom: 18px;
+  padding-top: 2px;
+  padding-bottom: 24px;
 }
 
 /* Hamburger button vertically aligned with final 'o' midline (42*0.385=16.2px -> center at 16px from bottom) */
@@ -360,14 +359,14 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   perspective: 1850px;
 }
 
 .calendar-wrapper {
   position: relative;
   z-index: 2;
-  width: min(100%, 468px, calc((86svh - 90px) * 0.707));
+  width: min(100%, 424px, calc((88svh - 190px) * 0.707));
   min-width: 260px;
   padding-top: 13%;
   transform-style: preserve-3d;
@@ -696,7 +695,7 @@ a {
 }
 
 .story-photo {
-  object-position: center bottom;
+  object-position: center 78%;
 }
 
 /* Todos los meses — baby blue background, 3×4 grid */
@@ -711,7 +710,7 @@ a {
 }
 
 .months-inner {
-  max-width: 1120px;
+  max-width: 1176px;
   margin: 0 auto;
 }
 
@@ -770,11 +769,11 @@ a {
   max-width: 100%;
   overflow-x: clip;
   background: var(--bg);
-  padding: clamp(56px, 7.5vw, 92px) 32px 24px;
+  padding: clamp(56px, 6.5vw, 80px) 32px 36px;
 }
 
 .about-inner {
-  max-width: 560px;
+  max-width: 720px;
   margin: 0 auto;
   text-align: center;
 }
@@ -802,7 +801,7 @@ a {
   font-size: clamp(1.02rem, 1.35vw, 1.15rem);
   line-height: 1.6;
   color: var(--ink-soft);
-  max-width: 44ch;
+  max-width: 56ch;
 }
 
 .about-copy strong {
@@ -815,15 +814,22 @@ a {
   position: relative;
   z-index: 1;
   width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   padding: 24px 32px;
   background: var(--bg);
   border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.site-footer-inner {
+  max-width: 1176px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  font-size: 0.9rem;
-  color: var(--ink-soft);
 }
 
 .footer-brand {
@@ -1139,9 +1145,13 @@ a {
 
   .site-footer {
     padding: 20px;
+  }
+
+  .site-footer-inner {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    gap: 10px;
   }
 }
 
